@@ -17,6 +17,10 @@
 # inherit from common nile-common
 -include device/sony/nile-common/BoardConfigCommon.mk
 
+# Display: 280 dpi, the same physical UI size as the XA2 at 320 and the XZ2C at 360 (about
+# 0.75 x ppi; this 6.0" 1080p panel is ~367 ppi). Stock is 480.
+TARGET_SCREEN_DENSITY := 280
+
 DEVICE_PATH := device/sony/discovery
 
 # HIDL
