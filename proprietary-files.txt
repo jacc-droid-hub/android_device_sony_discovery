@@ -10,7 +10,7 @@ vendor/etc/acdbdata/Sony/Sony_ganges_Headset_cal.acdb
 vendor/etc/acdbdata/Sony/Sony_ganges_Speaker_cal.acdb
 vendor/etc/acdbdata/Sony/workspaceFile_Sony_ganges.qwsp
 
-# Camera
+# Camera (libmmcamera_imglib.so from H3223 50.2.A.3.77)
 vendor/lib/hw/camera.sdm660.so
 vendor/lib/libarcimageprocess.so
 vendor/lib/libarcsoft_antishaking.so
@@ -67,7 +67,7 @@ vendor/lib/libmmcamera_faceproc2.so
 vendor/lib/libmmcamera_hdr_gb_lib.so
 vendor/lib/libmmcamera_hvx_add_constant.so
 vendor/lib/libmmcamera_hvx_grid_sum.so
-vendor/lib/libmmcamera_imglib.so
+vendor/lib/libmmcamera_imglib.so|746760c676fd7c147b7976b809f835c7bb65202b
 vendor/lib/libmmcamera_imglib_faceproc_adspstub.so
 vendor/lib/libmmcamera_interface.so
 vendor/lib/libmmcamera_paaf_lib.so
@@ -313,7 +313,7 @@ vendor/etc/IMX300/ISO9000_3200x1808.ncf
 # Camera OIS
 vendor/lib/libois_bu24228.so
 
-# Camera sensors
+# Camera sensors (libmmcamera_isp_linearization40.so from H3223 50.2.A.3.77)
 vendor/lib/libmmcamera2_sensor_modules.so
 vendor/lib/libmmcamera_imx219.so
 vendor/lib/libmmcamera_imx219_chicony.so
@@ -349,7 +349,7 @@ vendor/lib/libmmcamera_isp_hdr48.so
 vendor/lib/libmmcamera_isp_hdr_be_stats46.so
 vendor/lib/libmmcamera_isp_hdr_bhist_stats44.so
 vendor/lib/libmmcamera_isp_ihist_stats46.so
-vendor/lib/libmmcamera_isp_linearization40.so
+vendor/lib/libmmcamera_isp_linearization40.so|2bf15937b870697d1e62c6169d4aa457b7085528
 vendor/lib/libmmcamera_isp_ltm47.so
 vendor/lib/libmmcamera_isp_luma_adaptation40.so
 vendor/lib/libmmcamera_isp_mce40.so
@@ -412,8 +412,8 @@ vendor/etc/sensors/sensor_def_somc_platform.conf
 # Thermal
 vendor/etc/thermal-engine.conf
 
-# WiFi
-vendor/bin/cnss-daemon
+# WiFi (cnss-daemon from H3223 50.2.A.3.77: no longer uses a freed policy table)
+vendor/bin/cnss-daemon|8c0d8aafb5b7ebd98356fafcb30731e4053fa326
 vendor/etc/wifi/bdwlan.bin
 
 # Single-SIM modem configs - from H3223 50.2.A.3.77
